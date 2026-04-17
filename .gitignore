@@ -1,0 +1,8 @@
+.env
+package-lock.json
+/node_modules
+
+
+feedback-emails.csv
+test-emails.csv
+maintenance-emails.csv
